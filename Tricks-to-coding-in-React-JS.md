@@ -1,0 +1,1 @@
+I'm going to make this page basically an extended tutorial for myself on stuff I've learned while working on the project, that I can refer back to just in case I don't work on the project for a while and need a refresher.
